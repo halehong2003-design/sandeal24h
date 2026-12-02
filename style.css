@@ -591,7 +591,7 @@ main { overflow-x: clip; }
 
 @media (max-width: 720px) {
   body { font-size: 16px; }
-  .footer { padding-bottom: 96px; }   /* chừa chỗ cho huy hiệu Netlify ở góc dưới */
+  .footer { padding-bottom: 40px; }
   .footer__inner { padding-right: 64px; }   /* chữ không chạy xuống dưới 3 nút tròn bên phải */
   .topbar__inner { justify-content: space-between; height: 64px; }
   .logo__text { font-size: 20px; }
@@ -648,12 +648,11 @@ main { overflow-x: clip; }
   .sticker--crowd { top: -24px; right: -4px; font-size: 18px; }
   .sticker--crowd svg { width: 20px; height: 20px; }
 
-  /* 3 nút tròn nổi ở góc phải, nằm TRÊN huy hiệu "Powered by Netlify"
-     (huy hiệu cao ~64px ở góc dưới bên phải nên chừa 88px phía dưới) */
+  /* 3 nút tròn nổi ở góc dưới bên phải */
   .floatbar {
     position: fixed; z-index: 60;
     right: 14px;
-    bottom: calc(88px + env(safe-area-inset-bottom));
+    bottom: calc(18px + env(safe-area-inset-bottom));
     display: flex; flex-direction: column; gap: 10px;
     transition: opacity .25s ease, transform .25s ease;
   }
